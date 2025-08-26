@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>__MSG_appName__</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1 id="appTitle">__MSG_appName__</h1>
+    <p id="mainDescription">__MSG_hideCurrentPageImages__</p>
+
+    <div class="language-selector">
+      <label for="languageSelect" id="languageLabel">__MSG_language__</label>
+      <select id="languageSelect">
+        <option value="zh_CN" id="chineseOption">__MSG_chinese__</option>
+        <option value="en" id="englishOption">__MSG_english__</option>
+      </select>
+    </div>
+
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="toggleSwitch">
+        <span class="slider"></span>
+      </label>
+      <span id="statusText">__MSG_imagesVisible__</span>
+    </div>
+
+    <p class="tip-text" id="tipRefreshText">__MSG_tipRefresh__</p>
+
+    <div class="info">
+      <p id="supportedTypesTitle">__MSG_supportedImageTypes__</p>
+      <ul>
+        <li id="imgTagsDesc">__MSG_imgTags__</li>
+        <li id="cssBackgroundDesc">__MSG_cssBackgroundImages__</li>
+        <li id="svgImagesDesc">__MSG_svgImages__</li>
+        <li id="canvasImagesDesc">__MSG_canvasImages__</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

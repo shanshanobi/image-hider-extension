@@ -1,0 +1,66 @@
+{
+  "appName": {
+    "message": "Image Hider",
+    "description": "Extension name"
+  },
+  "appDescription": {
+    "message": "Hide all images on web pages with one click",
+    "description": "Extension description"
+  },
+  "hideImages": {
+    "message": "Hide Images",
+    "description": "Hide images button text"
+  },
+  "showImages": {
+    "message": "Show Images",
+    "description": "Show images button text"
+  },
+  "imagesHidden": {
+    "message": "Images Hidden",
+    "description": "Images hidden status text"
+  },
+  "imagesVisible": {
+    "message": "Images Visible",
+    "description": "Images visible status text"
+  },
+  "hideCurrentPageImages": {
+    "message": "Hide all images on the current page",
+    "description": "Main function description"
+  },
+  "supportedImageTypes": {
+    "message": "This extension will hide the following types of images:",
+    "description": "Supported image types title"
+  },
+  "imgTags": {
+    "message": "&lt;img&gt; tags",
+    "description": "img tags description"
+  },
+  "cssBackgroundImages": {
+    "message": "CSS background images",
+    "description": "CSS background images description"
+  },
+  "svgImages": {
+    "message": "SVG images",
+    "description": "SVG images description"
+  },
+  "canvasImages": {
+    "message": "Canvas images",
+    "description": "Canvas images description"
+  },
+  "language": {
+    "message": "Language",
+    "description": "Language selection label"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "Chinese option"
+  },
+  "english": {
+    "message": "English",
+    "description": "English option"
+  },
+  "tipRefresh": {
+    "message": "If it doesn't take effect, please refresh the current page and try again.",
+    "description": "Tip: refresh page"
+  }
+}

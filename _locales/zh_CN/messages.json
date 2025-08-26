@@ -1,0 +1,66 @@
+{
+  "appName": {
+    "message": "图片隐藏器",
+    "description": "扩展名称"
+  },
+  "appDescription": {
+    "message": "一键隐藏网页中的所有图片",
+    "description": "扩展描述"
+  },
+  "hideImages": {
+    "message": "隐藏图片",
+    "description": "隐藏图片按钮文本"
+  },
+  "showImages": {
+    "message": "显示图片",
+    "description": "显示图片按钮文本"
+  },
+  "imagesHidden": {
+    "message": "图片已隐藏",
+    "description": "图片隐藏状态文本"
+  },
+  "imagesVisible": {
+    "message": "图片可见",
+    "description": "图片可见状态文本"
+  },
+  "hideCurrentPageImages": {
+    "message": "隐藏当前网页中的所有图片",
+    "description": "主要功能描述"
+  },
+  "supportedImageTypes": {
+    "message": "此扩展会隐藏以下类型的图片：",
+    "description": "支持的图片类型标题"
+  },
+  "imgTags": {
+    "message": "&lt;img&gt; 标签",
+    "description": "img标签描述"
+  },
+  "cssBackgroundImages": {
+    "message": "CSS 背景图片",
+    "description": "CSS背景图片描述"
+  },
+  "svgImages": {
+    "message": "SVG 图像",
+    "description": "SVG图像描述"
+  },
+  "canvasImages": {
+    "message": "Canvas 图像",
+    "description": "Canvas图像描述"
+  },
+  "language": {
+    "message": "语言",
+    "description": "语言选择标签"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "中文选项"
+  },
+  "english": {
+    "message": "English",
+    "description": "英文选项"
+  },
+  "tipRefresh": {
+    "message": "如果切换后暂未生效，请刷新当前页面再试。",
+    "description": "提示刷新说明"
+  }
+}
